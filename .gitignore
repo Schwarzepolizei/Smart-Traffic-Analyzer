@@ -1,0 +1,12 @@
+venv/
+
+__pycache__/
+*.pyc
+*.pyd
+
+.ipynb_checkpoints
+
+output_video.mp4
+data/videos/*.mp4
+
+*.log
