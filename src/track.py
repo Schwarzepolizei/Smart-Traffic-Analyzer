@@ -4,7 +4,7 @@ from collections import defaultdict
 
 # ====== Настройки ======
 video_path = "data/videos/traffic3.mp4"
-output_path = "output_video.mp4"  # путь сохранения видео
+output_path = "output/output_video.mp4"  # путь сохранения видео
 model_path = "yolov8s.pt"
 conf_threshold = 0.2
 line_y = 400
